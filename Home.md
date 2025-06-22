@@ -3,10 +3,10 @@ Welcome to the **No Escapee** wiki!
 ### For Users
 
 #### Basic usage
-* [Keyboard shortcuts](https://github.com/DogFingerStudios/NoEscape/wiki/Keyboard-shortcuts) - The keyboard shortcuts present in DB4S
+* [Keyboard shortcuts](https://github.com/DogFingerStudios/NoEscape/wiki/Keyboard-shortcuts) - The keyboard shortcuts in gameplay
 
 ### For Developers
-* [Gameflow](https://github.com/DogFingerStudios/NoEscape/wiki/Gameflow) - Simple scripting language to control NPC behaviour
+* [Gameflow](https://github.com/DogFingerStudios/NoEscape/wiki/Gameflow) - Simple scripting language to control NPC behavior
 
 ### Other
 
