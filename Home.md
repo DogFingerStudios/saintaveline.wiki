@@ -6,7 +6,7 @@ Welcome to the **No Escapee** wiki!
 * [Keyboard shortcuts](https://github.com/DogFingerStudios/NoEscape/wiki/Keyboard-shortcuts) - The keyboard shortcuts present in DB4S
 
 ### For Developers
-* [Action Language](https://github.com/DogFingerStudios/NoEscape/wiki/Action-Language) - Simple action-based scripting language
+* [GameFlow](https://github.com/DogFingerStudios/NoEscape/wiki/Gameflow) - Simple scripting language to control NPC behaviour
 
 ### Other
 
