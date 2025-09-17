@@ -1,4 +1,4 @@
-Welcome to the **No Escapee** wiki!
+Welcome to the **No Escape** wiki!
 
 ### For Users
 
