@@ -1,22 +1,28 @@
 ## Introduction
 
-When initiating interaction one of these things will happen:
+The backbone of the Dialoge System is the `Conversation` class.
 
-1. The player is given a choice of things to say to the npc
-2. The player has no option and thus just starts speaking to the npc
-3. The npc says something to player
 
-Conversations can end in one of these ways:
+### Initialization
 
-1. The player aborts the conversation (i.e. by walking away, pressing escape, etc)
-2. The npc ends the conversation (i.e. by saying something like "I have to go now, see you later!")
-3. The player ends the conversation (i.e. by saying something like "I have to go now, see you later!")
+When a conversation starts, either the `Player` or an `NPC` will start the conversation.
+
+
+
 
 
 ```mermaid
-  graph TD;
-    PreIntro[*Player initiates conversation*]-->Intro;
-    Intro[**FlavaPop**: Move along, sir! Curfew begins in 10 minutes!]-->A[Respond Respectfully];
+flowchart TD;
+  PreIntro[fa:fa-user **Player**]-->Intro;
+  Intro[fa:fa-user **FlavaPop** <br/> _Move along, sir! Curfew begins in 10 minutes!_];
+  Intro-->C1{fa:fa-bullhorn How do you respond?};
+  C1-->|Respond Disrespectfully| A[**Player** <br/> _LOL, you look like a clown!_];
+  C1-->|Respond Respectfully| B[**Player** <br/> _Yes, sir!_];
+
+
+```
+
+
     Intro-->B[Respond Disrespectfully];
     Intro-->C[Ignore];
     A-->Intro;
@@ -25,7 +31,6 @@ Conversations can end in one of these ways:
     E-->Intro;
     D-->F[Respond Disrespectfully];
     F-->G[*FlavaPop attacks*];
-```
 
 
 ```
