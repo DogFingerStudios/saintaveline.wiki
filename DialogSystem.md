@@ -37,12 +37,30 @@ Conversations can end in one of these ways:
 This conversation tree takes place when the Player has arrived home and is inside the building. The player can converse with the guards outside the building.
 ```mermaid
   graph TD;
-    PreIntro[*Player initiates conversation*]-->Intro;
-    Intro[**Guard**: Stay inside, sir! Curfew ends at 6am tomorrow morning!];
-    Intro-->| Respond Respectfully| A[fa:fa-thumbs-up Create `RelationshipTraits` object and increase `Love`];
+    PreIntro[*]-->Intro;
+    Intro[**Guard** <br/> Stay inside!];
+    Intro-->C1{...};
+    C1-->|Respond Respectfully| A[**Player**<br/>'Yes sir! Please forgive me!'];
+    C1-->| Respond Disrespectfully| B[fa:fa-thumbs-down 'Get out of my sight before I bash your head in!'];
+    C1-->|Ignore| C[fa:fa-hand No change];
+
+```
+
+---
+
+```mermaid
+  graph TD;
+    PreIntro[*]-->Intro;
+    Intro[**Guard** <br/> Stay inside!];
+ 
+    Intro-->|Respond Respectfully| A[**Player**<br/>'Yes sir! Please forgive me!'];    
+    A-->A1(_Create `RelationshipTraits` object and increase `Love`_);
+    A1-->Exit[Exit conversation];
+
+
     Intro-->| Respond Disrespectfully| B[fa:fa-thumbs-down 'Get out of my sight before I bash your head in!'];
     Intro-->|Ignore| C[fa:fa-hand No change];
-    C-->Outro;
+    C-->Exit;
 
 ```
 
